@@ -1,0 +1,10 @@
+*.class
+/build/
+/out/
+/bin/
+.idea/
+.settings/
+*.iml
+.env
+.env.*
+!.env.example
